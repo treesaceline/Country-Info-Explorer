@@ -1,0 +1,6 @@
+{
+  "name": "Country Info Explorer",
+  "description": "A elegant and polished Country Info Explorer that retrieves detailed information and facts about countries from around the world using the REST Countries API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
